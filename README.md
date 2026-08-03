@@ -33,11 +33,6 @@
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
-<a href="https://YOUR-PORTFOLIO.vercel.app">
-<img src="https://skillicons.dev/icons?i=vercel" />
-</a>
-</p>
-
 ---
 
 ## 💻 Tech Stack
@@ -81,22 +76,6 @@ A modern responsive website built using HTML, CSS, JavaScript, and Tailwind CSS.
 
 ![](https://streak-stats.demolab.com?user=ahmadhassan786000&theme=tokyonight)
 
----
 
-## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=ahmadhassan786000&theme=tokyonight&no-frame=true&margin-w=10)
 
----
-
-## 🚀 Current Goals
-
-- ✅ Master Backend Development
-- ✅ Build Production-Ready MERN Projects
-- ✅ Learn System Design
-- ✅ Deploy Full-Stack Applications
-- ✅ Contribute to Open Source
-
----
-
-⭐ Thanks for visiting my profile! Feel free to connect and collaborate.
